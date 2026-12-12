@@ -39,7 +39,7 @@ export default function Footer() {
           </div>
 
           {/* Pillars */}
-          <div className="md:col-span-2 md:col-start-6">
+          <div className="md:col-span-2 md:col-start-5">
             <h4 className="font-heading text-xs font-medium uppercase tracking-widest text-neutral-600 mb-4">
               Naše oblasti
             </h4>
@@ -66,6 +66,23 @@ export default function Footer() {
                   className="text-neutral-500 hover:text-white transition-colors link-reveal"
                 >
                   Zabezpečení
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Product */}
+          <div className="md:col-span-2">
+            <h4 className="font-heading text-xs font-medium uppercase tracking-widest text-neutral-600 mb-4">
+              Produkt
+            </h4>
+            <ul className="space-y-2.5 text-sm">
+              <li>
+                <a
+                  href="/telemetry"
+                  className="text-neutral-500 hover:text-white transition-colors link-reveal"
+                >
+                  Unigrid Telemetry
                 </a>
               </li>
             </ul>
