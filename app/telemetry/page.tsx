@@ -206,6 +206,60 @@ export default function Telemetry() {
           </div>
         </section>
 
+        {/* Ukázky */}
+        <section id="ukazky" className="py-20 md:py-32 noise-bg">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-4">
+                Jak to vypadá
+              </h2>
+              <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
+                Ukázky z aplikace s vymyšlenými stanicemi.
+              </p>
+            </div>
+            <div className="max-w-5xl mx-auto">
+              <img
+                src="/telemetry/dashboard.webp"
+                alt="Úvodní přehled s počtem stanic, aktivními alarmy, aktuálními hodnotami a grafem"
+                width={1600}
+                height={1054}
+                loading="lazy"
+                className="w-full h-auto rounded-2xl border border-neutral-200 shadow-xl"
+              />
+              <p className="mt-3 text-sm text-neutral-500 text-center">
+                Úvodní přehled: stanice s poruchou, aktivní alarmy a hodnoty, které vás zajímají.
+              </p>
+            </div>
+            <div className="max-w-5xl mx-auto mt-16 grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
+              <div className="md:col-span-3">
+                <img
+                  src="/telemetry/grafy.webp"
+                  alt="Graf přítoku s uloženým pohledem, volbou časového rozsahu a exportem"
+                  width={1400}
+                  height={799}
+                  loading="lazy"
+                  className="w-full h-auto rounded-2xl border border-neutral-200 shadow-lg"
+                />
+                <p className="mt-3 text-sm text-neutral-500 text-center">
+                  Grafy: libovolný časový rozsah a export do tabulky nebo obrázku.
+                </p>
+              </div>
+              <div className="md:col-span-2">
+                <img
+                  src="/telemetry/telefon.webp"
+                  alt="Úvodní přehled v telefonu"
+                  width={560}
+                  height={1212}
+                  loading="lazy"
+                  className="w-full max-w-xs mx-auto h-auto rounded-3xl border border-neutral-200 shadow-lg"
+                />
+                <p className="mt-3 text-sm text-neutral-500 text-center">
+                  V telefonu: stejné údaje, i když nejste u počítače.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
         {/* Klíčové funkce */}
         <section id="funkce" className="py-20 md:py-32 bg-neutral-50 noise-bg">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
