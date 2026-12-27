@@ -97,6 +97,10 @@ const features = [
 
 const security = [
   {
+    title: "Přenos dat přes šifrovanou VPN",
+    text: "Stanice se k serveru připojují šifrovaným VPN tunelem, ne přes otevřený internet. Vaše PLC není zvenku dostupné a data cestou nikdo nepřečte. Do aplikace se přihlašujete přes zabezpečené HTTPS.",
+  },
+  {
     title: "Data máte pod kontrolou",
     text: "Aplikace neposílá data na cizí služby ani nesleduje uživatele. Běží u vás nebo na našem serveru a data patří vám.",
   },
@@ -288,11 +292,13 @@ export default function Telemetry() {
                 <h3 className="font-heading text-2xl font-bold mt-2 mb-4">Provoz u nás</h3>
                 <p className="text-neutral-300 leading-relaxed mb-6">
                   Nechcete se starat o server? Aplikaci provozujeme my, vy ji jen
-                  otevřete v prohlížeči. Stanice připojíme přes LTE modem,
-                  aktualizace a zálohy řešíme my.</p>
+                  otevřete v prohlížeči. Stanice připojíme přes LTE modem a šifrovanou VPN, nic z
+                  technologie není vystavené do internetu. Aktualizace a zálohy
+                  řešíme my.</p>
                 <ul className="space-y-2.5 text-sm text-neutral-300">
                   {[
                     "Bez vlastního serveru a jeho správy",
+                    "Data ze stanic jdou šifrovaným VPN tunelem, ne přes veřejný internet",
                     "Vaše vlastní účty a práva pro vaše lidi",
                     "Přehled o signálu a spotřebě dat u modemu",
                     "Přechod na vlastní server je možný kdykoliv",
@@ -331,7 +337,7 @@ export default function Telemetry() {
                 je bezpečnost a spolehlivost součástí od začátku.</p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {security.map((s) => (
                 <div key={s.title} className="bg-white border border-neutral-200 rounded-xl p-6">
                   <div className="flex items-center gap-2 mb-3">
