@@ -123,14 +123,15 @@ export default function Telemetry() {
         <section className="pt-20 md:pt-24 noise-bg">
           <div className="dot-grid">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
-              <div className="max-w-4xl">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div className="lg:col-span-6">
                 <div className="flex items-center gap-3 mb-8">
                   <div className="h-px w-12 bg-primary-600"></div>
                   <span className="font-mono text-xs tracking-widest uppercase text-primary-600">
                     Produkt
                   </span>
                 </div>
-                <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-neutral-900 leading-tight tracking-tight mb-6">
+                <h1 className="font-heading text-4xl md:text-5xl lg:text-5xl font-bold text-neutral-900 leading-tight tracking-tight mb-6">
                   <span className="text-primary-600">Unigrid Telemetry</span>
                   <br />
                   dohled stanic a technologií v prohlížeči
@@ -154,7 +155,7 @@ export default function Telemetry() {
                     Co umí
                   </a>
                 </div>
-                <dl className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-2xl">
+                <dl className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-xl">
                   {[
                     ["Vše na jednom místě", "všechny stanice"],
                     ["Alarmy", "e-mail, SMS, Telegram"],
@@ -168,6 +169,16 @@ export default function Telemetry() {
                   ))}
                 </dl>
               </div>
+              <div className="hidden lg:block lg:col-span-6">
+                <img
+                  src="/telemetry/dashboard.webp"
+                  alt="Úvodní přehled Unigrid Telemetry s alarmy, hodnotami a grafem"
+                  width={1600}
+                  height={1054}
+                  className="w-full h-auto rounded-2xl border border-neutral-200 shadow-2xl"
+                />
+              </div>
+            </div>
             </div>
           </div>
         </section>
