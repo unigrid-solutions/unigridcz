@@ -225,7 +225,7 @@ export default function Telemetry() {
                 Jak to vypadá
               </h2>
               <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
-                Ukázky z aplikace s vymyšlenými stanicemi.
+                Takhle vypadá aplikace při běžné práci.
               </p>
             </div>
             <div className="max-w-5xl mx-auto">
