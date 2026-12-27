@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Unigrid Telemetry – dohled stanic a technologií | Unigrid Solutions",
   description:
-    "Webová aplikace pro dohled vodohospodářské a technologické infrastruktury. Čtení z PLC přes Modbus TCP a MQTT, alarmy s kvitací, notifikace e-mailem a SMS, historie, zápis do PLC. Nasazení u vás i provoz u nás.",
+    "Webová aplikace pro dohled vodohospodářské a technologické infrastruktury. Čtení z PLC přes Modbus TCP a MQTT, alarmy s kvitací, notifikace e-mailem, SMS a Telegramem, grafy a historie, dashboard na míru, aplikace v telefonu, zápis do PLC. Nasazení u vás i provoz u nás.",
   keywords: [
     "Unigrid Telemetry",
     "telemetrie",
@@ -40,11 +40,11 @@ const problems = [
   },
   {
     title: "Porucha, o které se dozvíte pozdě",
-    text: "Překročení hladiny, výpadek čerpadla nebo ztráta spojení vyvolá alarm a odejde e-mailem či SMS lidem, kteří mají službu.",
+    text: "Překročení hladiny, výpadek čerpadla nebo ztráta spojení vyvolá alarm a odejde e-mailem, SMS nebo zprávou v Telegramu lidem, kteří mají službu.",
   },
   {
     title: "Chybějící historie",
-    text: "Průběhy hladin, průtoků a stavů zůstávají uložené pro zpětné dohledání, grafy i export do tabulky.",
+    text: "Průběhy hladin, průtoků a stavů zůstávají uložené pro zpětné dohledání. Grafy si poskládáte sami, uložíte a exportujete do tabulky nebo obrázku.",
   },
   {
     title: "Zásah na dálku",
@@ -64,8 +64,8 @@ const features = [
     icon: "M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9",
   },
   {
-    title: "Notifikace e-mailem a SMS",
-    text: "Skupiny příjemců s eskalací a tichými hodinami (kritické alarmy projdou vždy). E-mail přes váš SMTP, SMS přes vlastní GSM/LTE bránu bez placeného SMS poskytovatele, volitelně webhook. Každý pokus o doručení je zalogovaný.",
+    title: "Notifikace e-mailem, SMS a Telegramem",
+    text: "Skupiny příjemců s eskalací a tichými hodinami (kritické alarmy projdou vždy). E-mail přes váš SMTP nebo e-mailovou službu, SMS přes vlastní LTE bránu nebo SMS službu, zprávy v Telegramu, volitelně webhook. Každý pokus o doručení je zalogovaný.",
     icon: "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z",
   },
   {
@@ -93,12 +93,32 @@ const features = [
     text: "Administrátor spravuje stanice, body, pravidla a uživatele. Operátor kvituje alarmy a zapisuje do PLC. Prohlížeč jen sleduje. Nový uživatel si při prvním přihlášení musí změnit heslo.",
     icon: "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z",
   },
+  {
+    title: "Grafy podle vás",
+    text: "Poskládejte si graf z bodů libovolných stanic: více panelů pod sebou, vlastní osy a měřítka, prahové čáry, popisky. Pohled si uložíte, sdílíte s kolegy a exportujete do CSV nebo obrázku.",
+    icon: "M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z",
+  },
+  {
+    title: "Dashboard na míru",
+    text: "Přehled stanic, aktivních alarmů nebo konkrétní hodnoty si rozložíte z widgetů na plochu. Zvlášť pro počítač, tablet a telefon, s oblíbenými stanicemi a filtrem jen na ty s problémem.",
+    icon: "M4 5a1 1 0 011-1h4a1 1 0 011 1v5a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM14 5a1 1 0 011-1h4a1 1 0 011 1v2a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 16a1 1 0 011-1h4a1 1 0 011 1v3a1 1 0 01-1 1H5a1 1 0 01-1-1v-3zM14 12a1 1 0 011-1h4a1 1 0 011 1v7a1 1 0 01-1 1h-4a1 1 0 01-1-1v-7z",
+  },
+  {
+    title: "Aplikace v telefonu",
+    text: "Telemetry se dá nainstalovat na plochu telefonu jako aplikace. Rozhraní je navržené i pro malou obrazovku a alarmy vidíte, i když zrovna nejste u počítače.",
+    icon: "M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z",
+  },
+  {
+    title: "Více organizací",
+    text: "Každá organizace má vlastní stanice, uživatele a nastavení notifikací, oddělené od ostatních. Jeden uživatel může patřit do více organizací a mezi nimi se přepíná.",
+    icon: "M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0H5m14 0h2M5 21H3M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5",
+  },
 ];
 
 const security = [
   {
-    title: "Žádné závislosti na internetu",
-    text: "Aplikace za běhu nesahá nikam ven – žádné CDN, cizí fonty ani analytika. Jediná odchozí spojení jsou ta, která nastavíte: stanice, MQTT broker, SMTP, SMS brána.",
+    title: "Žádné skryté spojení ven",
+    text: "Aplikace nepoužívá CDN, cizí fonty ani analytiku. Odchozí spojení jsou jen ta, která nastavíte: stanice, MQTT broker, e-mail, SMS brána nebo Telegram. Bez nich běží i v síti bez internetu.",
   },
   {
     title: "Malá útočná plocha",
@@ -146,7 +166,7 @@ export default function Telemetry() {
                 <p className="text-lg md:text-xl text-neutral-500 mb-8 leading-relaxed">
                   Webová aplikace pro dohled vodohospodářské a technologické
                   infrastruktury: čte data z PLC, hlídá meze, posílá alarmy
-                  e-mailem a SMS a ukládá historii. Běží u vás na vlastním
+                  e-mailem, SMS a Telegramem a ukládá historii. Běží u vás na vlastním
                   serveru, nebo ji provozujeme my.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
@@ -167,7 +187,7 @@ export default function Telemetry() {
                   {[
                     ["Modbus TCP", "čtení i zápis"],
                     ["MQTT", "příjem dat"],
-                    ["E-mail / SMS", "alarmy"],
+                    ["E-mail / SMS / Telegram", "alarmy"],
                     ["Offline", "instalace bez internetu"],
                   ].map(([k, v]) => (
                     <div key={k} className="border-t-2 border-primary-600 pt-3">
@@ -313,7 +333,9 @@ export default function Telemetry() {
                 <ul className="space-y-2.5 text-sm text-neutral-300">
                   {[
                     "Bez vlastního hardwaru a správy serveru",
-                    "Vlastní účty a role pro vaše lidi",
+                    "Vaše organizace s vlastními účty, rolemi a notifikacemi",
+                    "Stanice přes LTE router a VPN, včetně přehledu signálu a spotřeby dat modemu",
+                    "Časově omezený servisní přístup k PLC přes VPN",
                     "Stejná aplikace – přechod na vlastní server je možný kdykoliv",
                   ].map((t) => (
                     <li key={t} className="flex items-start gap-2">
