@@ -352,9 +352,9 @@ export default function Home() {
                   Unigrid Telemetry
                 </h3>
                 <p className="text-neutral-400 text-sm">
-                  Webová aplikace pro dohled stanic: Modbus TCP a MQTT, alarmy
-                  s notifikací e-mailem a SMS, historie, zápis do PLC. Na vašem
-                  serveru nebo u nás.
+                  Webová aplikace pro dohled stanic: hodnoty na jednom místě,
+                  zpráva o poruše e-mailem, SMS nebo v Telegramu, grafy
+                  a historie. Na vašem serveru nebo u nás.
                 </p>
               </div>
               <div className="flex items-center text-primary-400 font-heading font-medium text-sm group-hover:gap-3 gap-2 transition-all flex-shrink-0">
