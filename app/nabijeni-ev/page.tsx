@@ -128,14 +128,15 @@ export default function NabijeniEV() {
         <section className="pt-20 md:pt-24 noise-bg">
           <div className="dot-grid">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
-              <div className="max-w-4xl">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div className="lg:col-span-6">
                 <div className="flex items-center gap-3 mb-8">
                   <div className="h-px w-12 bg-primary-600"></div>
                   <span className="font-mono text-xs tracking-widest uppercase text-primary-600">
                     Produkt
                   </span>
                 </div>
-                <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-neutral-900 leading-tight tracking-tight mb-6">
+                <h1 className="font-heading text-4xl md:text-5xl lg:text-5xl font-bold text-neutral-900 leading-tight tracking-tight mb-6">
                   <span className="text-primary-600">{CHARGER_NAME}</span>
                   <span className="sr-only"> – </span>
                   <br />
@@ -174,6 +175,16 @@ export default function NabijeniEV() {
                   ))}
                 </dl>
               </div>
+              <div className="hidden lg:block lg:col-span-6">
+                <img
+                  src="/nabijeni-ev/prehled.webp"
+                  alt={`Přehled ${CHARGER_NAME}: nabíječky, jejich stav a právě probíhající nabíjení`}
+                  width={1600}
+                  height={989}
+                  className="w-full h-auto rounded-2xl border border-neutral-200 shadow-2xl"
+                />
+              </div>
+            </div>
             </div>
           </div>
         </section>
@@ -256,6 +267,61 @@ export default function NabijeniEV() {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        {/* Ukázky */}
+        <section id="ukazky" className="py-20 md:py-32 noise-bg">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-4">
+                Jak to vypadá
+              </h2>
+              <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
+                Takhle vypadá aplikace při běžném provozu.
+              </p>
+            </div>
+            <div className="max-w-5xl mx-auto">
+              <img
+                src="/nabijeni-ev/prehled.webp"
+                alt="Přehled se stavem nabíječek, kdo právě nabíjí a kolik, a poslední události"
+                width={1600}
+                height={989}
+                loading="lazy"
+                className="w-full h-auto rounded-2xl border border-neutral-200 shadow-xl"
+              />
+              <p className="mt-3 text-sm text-neutral-500 text-center">
+                Přehled: které nabíječky jsou volné, kde se nabíjí a co se naposledy dělo.
+              </p>
+            </div>
+            <div className="max-w-5xl mx-auto mt-16 grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
+              <div className="md:col-span-3">
+                <img
+                  src="/nabijeni-ev/mesicni-prehled.webp"
+                  alt="Měsíční přehled: kWh a částky firemně a soukromě, rozpis podle lidí a tlačítko exportu"
+                  width={1400}
+                  height={875}
+                  loading="lazy"
+                  className="w-full h-auto rounded-2xl border border-neutral-200 shadow-lg"
+                />
+                <p className="mt-3 text-sm text-neutral-500 text-center">
+                  Měsíční přehled: firemní a soukromé nabíjení po lidech a autech, export pro účetní.
+                </p>
+              </div>
+              <div className="md:col-span-2">
+                <img
+                  src="/nabijeni-ev/telefon.webp"
+                  alt="Stránka nabíječky v telefonu po načtení QR štítku: výběr auta a tlačítko Spustit nabíjení"
+                  width={560}
+                  height={718}
+                  loading="lazy"
+                  className="w-full max-w-xs mx-auto h-auto rounded-3xl border border-neutral-200 shadow-lg"
+                />
+                <p className="mt-3 text-sm text-neutral-500 text-center">
+                  V telefonu: načtete QR štítek, vyberete auto a spustíte nabíjení.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
