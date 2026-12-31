@@ -66,7 +66,7 @@ export default function Header() {
               href="/chytre-rizeni-fve"
               className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-energy-600 transition-colors"
             >
-              Fotovoltaika
+              Chytré řízení FVE
             </a>
             <button
               onClick={() => scrollToSection('o-nas')}
@@ -124,7 +124,7 @@ export default function Header() {
                 href="/chytre-rizeni-fve"
                 className="text-neutral-700 hover:text-energy-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
               >
-                Fotovoltaika
+                Chytré řízení FVE
               </a>
               <button
                 onClick={() => scrollToSection('o-nas')}
