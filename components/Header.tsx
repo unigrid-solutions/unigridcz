@@ -49,7 +49,7 @@ export default function Header() {
             />
           </a>
 
-          <div className="hidden md:flex md:items-center md:space-x-1">
+          <div className="hidden lg:flex lg:items-center lg:space-x-1">
             <a
               href="/mar-telemetrie"
               className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-primary-600 transition-colors"
@@ -61,6 +61,12 @@ export default function Header() {
               className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-primary-600 transition-colors"
             >
               Unigrid Telemetry
+            </a>
+            <a
+              href="/nabijeni-ev"
+              className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-primary-600 transition-colors"
+            >
+              Nabíjení EV
             </a>
             <a
               href="/chytre-rizeni-fve"
@@ -84,7 +90,7 @@ export default function Header() {
 
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 rounded-lg text-neutral-700 hover:bg-neutral-100 transition-colors relative z-10"
+            className="lg:hidden p-2 rounded-lg text-neutral-700 hover:bg-neutral-100 transition-colors relative z-10"
             aria-label="Toggle menu"
           >
             <svg
@@ -106,7 +112,7 @@ export default function Header() {
         </div>
 
         {isMenuOpen && (
-          <div className="md:hidden py-6 border-t border-neutral-200 bg-white">
+          <div className="lg:hidden py-6 border-t border-neutral-200 bg-white">
             <div className="flex flex-col space-y-1">
               <a
                 href="/mar-telemetrie"
@@ -119,6 +125,12 @@ export default function Header() {
                 className="text-neutral-700 hover:text-primary-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
               >
                 Unigrid Telemetry
+              </a>
+              <a
+                href="/nabijeni-ev"
+                className="text-neutral-700 hover:text-primary-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
+              >
+                Nabíjení EV
               </a>
               <a
                 href="/chytre-rizeni-fve"

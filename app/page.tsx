@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { CHARGER_NAME } from '@/lib/charger';
 
 export default function Home() {
   return (
@@ -281,6 +282,57 @@ export default function Home() {
                   Webová aplikace pro dohled stanic: hodnoty na jednom místě,
                   zpráva o poruše e-mailem, SMS nebo v Telegramu, grafy
                   a historie. Na vašem serveru nebo u nás.
+                </p>
+              </div>
+              <div className="flex items-center text-primary-400 font-heading font-medium text-sm group-hover:gap-3 gap-2 transition-all flex-shrink-0">
+                Více o produktu
+                <svg
+                  className="w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  />
+                </svg>
+              </div>
+            </a>
+
+            {/* Produkt - nabíjení elektromobilů */}
+            <a
+              href="/nabijeni-ev"
+              className="group mt-4 flex flex-col sm:flex-row sm:items-center gap-5 bg-neutral-900 text-white rounded-2xl p-6 md:p-8 hover:bg-neutral-800 transition-colors"
+            >
+              <div className="w-12 h-12 bg-primary-500/20 border border-primary-500/40 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg
+                  className="w-6 h-6 text-primary-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.5}
+                    d="M13 10V3L4 14h7v7l9-11h-7z"
+                  />
+                </svg>
+              </div>
+              <div className="flex-1">
+                <div className="font-mono text-xs tracking-widest uppercase text-primary-400 mb-1">
+                  Náš produkt
+                </div>
+                <h3 className="font-heading text-xl font-bold mb-1">
+                  {CHARGER_NAME}
+                </h3>
+                <p className="text-neutral-400 text-sm">
+                  Správa nabíječek elektromobilů: nabíjení na kartu nebo
+                  z telefonu, rozlišení firemního a soukromého nabíjení
+                  a měsíční přehled pro účetní.
                 </p>
               </div>
               <div className="flex items-center text-primary-400 font-heading font-medium text-sm group-hover:gap-3 gap-2 transition-all flex-shrink-0">
