@@ -259,6 +259,49 @@ export default function NabijeniEV() {
           </div>
         </section>
 
+        {/* Hosté a zákazníci */}
+        <section id="hoste" className="py-16 md:py-24 noise-bg">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+              <div className="lg:col-span-5">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="h-px w-12 bg-primary-600"></div>
+                  <span className="font-mono text-xs tracking-widest uppercase text-primary-600">
+                    Nejen pro vlastní auta
+                  </span>
+                </div>
+                <h2 className="font-heading text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-4">
+                  Nabíjení i pro hosty a zákazníky
+                </h2>
+                <p className="text-neutral-600 leading-relaxed">
+                  Nabíječky nemusí sloužit jen vašim autům. Hotel, restaurace,
+                  obchod, firma s návštěvami nebo obec může nabíjení nabídnout
+                  hostům, zákazníkům a nájemníkům.
+                </p>
+              </div>
+              <div className="lg:col-span-7">
+                <ul className="space-y-4 text-neutral-600">
+                  {[
+                    "Každý dostane vlastní přístup: kartu, nebo účet pro start z telefonu přes QR štítek.",
+                    "U každého uživatele nastavíte vlastní cenu za kWh, třeba jinou pro hosty a jinou pro zaměstnance.",
+                    "Nabíjení se zapisuje samo, na konci měsíce máte přehled, komu kolik kWh a Kč vyúčtovat.",
+                    "Přístup můžete kdykoli zrušit, třeba ztracenou kartu nebo hosta, který odjel.",
+                  ].map((t) => (
+                    <li key={t} className="flex items-start gap-3">
+                      <CheckIcon className="w-5 h-5 text-primary-600 mt-0.5" />
+                      <span>{t}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-6 text-sm text-neutral-500">
+                  Samotnou platbu aplikace nevyřizuje, vyúčtování děláte podle
+                  měsíčního přehledu.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Ukázky */}
         <section id="ukazky" className="py-20 md:py-32 noise-bg">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
