@@ -155,6 +155,15 @@ export default function Telemetry() {
                     Co umí
                   </a>
                 </div>
+                <p className="mt-6 text-sm text-neutral-500">
+                  Už Unigrid Telemetry používáte?{" "}
+                  <a
+                    href="https://telemetry.unigrid.cz"
+                    className="font-medium text-primary-600 hover:text-primary-700 underline underline-offset-4"
+                  >
+                    Přihlásit se do aplikace
+                  </a>
+                </p>
                 <dl className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-xl">
                   {[
                     ["Vše na jednom místě", "všechny stanice"],
@@ -441,7 +450,16 @@ export default function Telemetry() {
                   +420 733 348 366
                 </a>
               </div>
-              <p className="mt-8 text-sm text-neutral-500">
+              <p className="mt-8 text-sm text-neutral-400">
+                Už máte přístup?{" "}
+                <a
+                  href="https://telemetry.unigrid.cz"
+                  className="text-neutral-200 hover:text-white link-reveal"
+                >
+                  Přihlásit se do aplikace
+                </a>
+              </p>
+              <p className="mt-3 text-sm text-neutral-500">
                 Hledáte návrh měření a regulace na míru?{" "}
                 <Link href="/mar-telemetrie" className="text-neutral-300 hover:text-white link-reveal">
                   Služby MaR a telemetrie
