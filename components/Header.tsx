@@ -68,12 +68,6 @@ export default function Header() {
             >
               Fotovoltaika
             </a>
-            <a
-              href="/zabezpeceni"
-              className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-security-600 transition-colors"
-            >
-              Zabezpečení
-            </a>
             <button
               onClick={() => scrollToSection('o-nas')}
               className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-primary-600 transition-colors"
@@ -131,12 +125,6 @@ export default function Header() {
                 className="text-neutral-700 hover:text-energy-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
               >
                 Fotovoltaika
-              </a>
-              <a
-                href="/zabezpeceni"
-                className="text-neutral-700 hover:text-security-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
-              >
-                Zabezpečení
               </a>
               <button
                 onClick={() => scrollToSection('o-nas')}

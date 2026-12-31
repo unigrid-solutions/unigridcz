@@ -21,16 +21,14 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Unigrid Solutions - Automatizace, FVE a zabezpečení",
+  title: "Unigrid Solutions - Automatizace a FVE",
   description:
-    "Průmyslová automatizace, chytré řízení FVE, zabezpečení objektů. Vodohospodářství, MaR, telemetrie, PLC, EZS Jablotron.",
+    "Průmyslová automatizace, chytré řízení FVE. Vodohospodářství, MaR, telemetrie, PLC.",
   keywords: [
     "PLC",
     "automatizace",
     "telemetrie",
     "MaR",
-    "EZS",
-    "Jablotron",
     "fotovoltaika",
     "vodohospodářství",
   ],
