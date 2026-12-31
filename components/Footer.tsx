@@ -17,7 +17,7 @@ export default function Footer() {
               className="brightness-0 invert opacity-90 mb-5"
             />
             <p className="text-sm text-neutral-500 leading-relaxed mb-6">
-              Automatizace a FVE.
+              Automatizace, telemetrie a chytré řízení FVE.
               <br />
               Od návrhu po dlouhodobý servis.
             </p>
@@ -57,7 +57,7 @@ export default function Footer() {
                   href="/chytre-rizeni-fve"
                   className="text-neutral-500 hover:text-white transition-colors link-reveal"
                 >
-                  Fotovoltaika
+                  Chytré řízení FVE
                 </a>
               </li>
             </ul>

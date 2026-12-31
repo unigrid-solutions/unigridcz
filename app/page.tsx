@@ -21,12 +21,12 @@ export default function Home() {
                 <h1 className="font-heading text-5xl md:text-6xl lg:text-8xl font-bold text-neutral-900 leading-[0.95] tracking-tight mb-8 opacity-0 animate-fade-in-up stagger-1">
                   Automatizace
                   <br />
-                  <span className="text-primary-600">&amp; fotovoltaika</span>
+                  <span className="text-primary-600">&amp; telemetrie</span>
                 </h1>
 
                 <p className="text-lg md:text-xl text-neutral-500 mb-10 max-w-xl leading-relaxed opacity-0 animate-fade-in-up stagger-2">
-                  Navrhujeme a realizujeme systémy řízení a měření pro průmysl
-                  i fotovoltaiku. Od prvního návrhu po dlouhodobý
+                  Navrhujeme a realizujeme systémy řízení, měření a telemetrie
+                  pro průmysl a vodohospodářství. Od prvního návrhu po dlouhodobý
                   servis.
                 </p>
 
@@ -152,7 +152,7 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* Pillar 2 - Fotovoltaika */}
+              {/* Pillar 2 - Chytré řízení FVE */}
               <div
                 className="pillar-card relative bg-white border border-neutral-200 rounded-2xl p-8 hover:shadow-xl hover:shadow-energy-500/10 overflow-hidden"
               >
@@ -179,11 +179,12 @@ export default function Home() {
                   </div>
 
                   <h3 className="font-heading text-2xl font-bold text-neutral-900 mb-3">
-                    Fotovoltaika
+                    Chytré řízení FVE
                   </h3>
                   <p className="text-neutral-500 leading-relaxed mb-6">
-                    Chytré řízení FVE a nezávislé konzultace. Pomůžeme vám
-                    vytěžit maximum z vaší elektrárny.
+                    Pomáháme majitelům FVE využít co nejvíc vyrobené energie:
+                    chytré řízení spotřeby a nezávislé konzultace. Elektrárny
+                    neinstalujeme.
                   </p>
 
                   <ul className="space-y-2 text-sm text-neutral-400 mb-8">
@@ -350,8 +351,8 @@ export default function Home() {
                 </h2>
                 <div className="space-y-4 text-neutral-600 leading-relaxed text-lg">
                   <p>
-                    Specializujeme se na automatizaci a fotovoltaiku
-                    průmyslových i komerčních objektů. Kombinujeme praktické
+                    Specializujeme se na průmyslovou automatizaci, telemetrii
+                    a chytré řízení spotřeby z fotovoltaiky. Kombinujeme praktické
                     zkušenosti s moderními technologiemi.
                   </p>
                   <p>

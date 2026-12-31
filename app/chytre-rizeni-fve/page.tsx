@@ -32,7 +32,7 @@ export default function ChytreRizeniFVE() {
                 <div className="flex items-center gap-3 mb-8">
                   <div className="h-px w-12 bg-energy-600"></div>
                   <span className="font-mono text-xs tracking-widest uppercase text-energy-600">
-                    Fotovoltaika &amp; chytré řízení
+                    Chytré řízení FVE
                   </span>
                 </div>
                 <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-neutral-900 leading-tight tracking-tight mb-6">
@@ -41,7 +41,8 @@ export default function ChytreRizeniFVE() {
                 </h1>
                 <p className="text-lg md:text-xl text-neutral-500 mb-8 leading-relaxed">
                   Maximalizujte výnos z vaší FVE. Inteligentní systémy pro řízení
-                  spotřeby, akumulace a minimalizaci přetoků do sítě.
+                  spotřeby, akumulace a minimalizaci přetoků do sítě. Elektrárny
+                  neinstalujeme, pomáháme využít to, co už vyrábí.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <a
