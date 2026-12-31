@@ -136,6 +136,14 @@ export default function Footer() {
             &copy; {currentYear} Unigrid Solutions s.r.o. · Nové sady 988/2,
             602 00 Brno · IČO: 08899541 · DIČ: CZ08899541
           </p>
+          <p className="font-mono text-xs text-neutral-600 text-center mt-2">
+            <a
+              href="/ochrana-osobnich-udaju"
+              className="hover:text-white transition-colors link-reveal"
+            >
+              Zásady ochrany osobních údajů
+            </a>
+          </p>
         </div>
       </div>
     </footer>
