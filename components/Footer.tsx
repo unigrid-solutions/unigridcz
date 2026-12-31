@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { CHARGER_NAME } from '@/lib/charger';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -66,7 +67,7 @@ export default function Footer() {
           {/* Product */}
           <div className="md:col-span-2">
             <h4 className="font-heading text-xs font-medium uppercase tracking-widest text-neutral-600 mb-4">
-              Produkt
+              Produkty
             </h4>
             <ul className="space-y-2.5 text-sm">
               <li>
@@ -75,6 +76,14 @@ export default function Footer() {
                   className="text-neutral-500 hover:text-white transition-colors link-reveal"
                 >
                   Unigrid Telemetry
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/nabijeni-ev"
+                  className="text-neutral-500 hover:text-white transition-colors link-reveal"
+                >
+                  {CHARGER_NAME}
                 </a>
               </li>
             </ul>
