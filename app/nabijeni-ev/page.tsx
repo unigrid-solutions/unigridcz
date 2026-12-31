@@ -108,17 +108,6 @@ const steps = [
   },
 ];
 
-const upcoming = [
-  {
-    title: "Nabíjení z přebytků fotovoltaiky",
-    text: "Nabíječky budou přizpůsobovat výkon tomu, kolik elektřiny zrovna vyrábí vaše fotovoltaika. Funkci máme rozpracovanou a zatím ji nenabízíme.",
-  },
-  {
-    title: "Řídicí jednotka přímo na místě",
-    text: "Jednotka v lokalitě bude sama ověřovat karty a řídit nabíjení, takže nabíjení na kartu poběží i bez internetu. Bez spojení nepůjde jen start z telefonu. Část v aplikaci je hotová, samotnou jednotku ještě dokončujeme.",
-  },
-];
-
 export default function NabijeniEV() {
   return (
     <>
@@ -349,43 +338,6 @@ export default function NabijeniEV() {
                   </span>
                   <h3 className="font-heading text-xl font-bold text-neutral-900 mt-2 mb-3">{s.title}</h3>
                   <p className="text-sm text-neutral-600 leading-relaxed">{s.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Připravujeme */}
-        <section id="pripravujeme" className="py-20 md:py-32 bg-neutral-50 noise-bg">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="max-w-3xl mb-12">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="h-px w-12 bg-energy-600"></div>
-                <span className="font-mono text-xs tracking-widest uppercase text-energy-600">
-                  Připravujeme
-                </span>
-              </div>
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-4">
-                Na čem pracujeme
-              </h2>
-              <p className="text-lg text-neutral-600">
-                Tyhle funkce zatím nejsou hotové. Píšeme o nich, ať víte, kam
-                aplikace směřuje.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-              {upcoming.map((u) => (
-                <div
-                  key={u.title}
-                  className="relative bg-white border border-neutral-200 rounded-2xl p-8 overflow-hidden"
-                >
-                  <div className="absolute top-0 left-0 w-1 h-full bg-energy-500 rounded-l-2xl"></div>
-                  <span className="inline-block font-mono text-xs tracking-widest uppercase text-energy-700 bg-energy-50 border border-energy-200 rounded-full px-3 py-1">
-                    Připravujeme
-                  </span>
-                  <h3 className="font-heading text-xl font-bold text-neutral-900 mt-4 mb-3">{u.title}</h3>
-                  <p className="text-sm text-neutral-600 leading-relaxed">{u.text}</p>
                 </div>
               ))}
             </div>
