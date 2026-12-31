@@ -57,6 +57,12 @@ export default function Header() {
               Automatizace
             </a>
             <a
+              href="/telemetry"
+              className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-primary-600 transition-colors"
+            >
+              Unigrid Telemetry
+            </a>
+            <a
               href="/chytre-rizeni-fve"
               className="link-reveal px-4 py-2 text-sm font-heading font-medium text-neutral-700 hover:text-energy-600 transition-colors"
             >
@@ -113,6 +119,12 @@ export default function Header() {
                 className="text-neutral-700 hover:text-primary-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
               >
                 Automatizace
+              </a>
+              <a
+                href="/telemetry"
+                className="text-neutral-700 hover:text-primary-600 transition-colors font-heading font-medium text-left px-3 py-3 rounded-lg hover:bg-neutral-50"
+              >
+                Unigrid Telemetry
               </a>
               <a
                 href="/chytre-rizeni-fve"

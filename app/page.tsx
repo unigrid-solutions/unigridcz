@@ -324,6 +324,57 @@ export default function Home() {
               </a>
             </div>
 
+            {/* Produkt - Unigrid Telemetry */}
+            <a
+              href="/telemetry"
+              className="group mt-8 flex flex-col sm:flex-row sm:items-center gap-5 bg-neutral-900 text-white rounded-2xl p-6 md:p-8 hover:bg-neutral-800 transition-colors"
+            >
+              <div className="w-12 h-12 bg-primary-500/20 border border-primary-500/40 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg
+                  className="w-6 h-6 text-primary-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.5}
+                    d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"
+                  />
+                </svg>
+              </div>
+              <div className="flex-1">
+                <div className="font-mono text-xs tracking-widest uppercase text-primary-400 mb-1">
+                  Náš produkt
+                </div>
+                <h3 className="font-heading text-xl font-bold mb-1">
+                  Unigrid Telemetry
+                </h3>
+                <p className="text-neutral-400 text-sm">
+                  Webová aplikace pro dohled stanic: hodnoty na jednom místě,
+                  zpráva o poruše e-mailem, SMS nebo v Telegramu, grafy
+                  a historie. Na vašem serveru nebo u nás.
+                </p>
+              </div>
+              <div className="flex items-center text-primary-400 font-heading font-medium text-sm group-hover:gap-3 gap-2 transition-all flex-shrink-0">
+                Více o produktu
+                <svg
+                  className="w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  />
+                </svg>
+              </div>
+            </a>
+
             {/* IT infrastruktura - info */}
             <div className="mt-8 max-w-2xl">
               <div className="flex items-center bg-neutral-100 rounded-xl p-6">
