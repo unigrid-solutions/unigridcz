@@ -19,16 +19,14 @@ export default function Home() {
                 </div>
 
                 <h1 className="font-heading text-5xl md:text-6xl lg:text-8xl font-bold text-neutral-900 leading-[0.95] tracking-tight mb-8 opacity-0 animate-fade-in-up stagger-1">
-                  Automatizace,
+                  Automatizace
                   <br />
-                  fotovoltaika
-                  <br />
-                  <span className="text-primary-600">&amp; zabezpečení</span>
+                  <span className="text-primary-600">&amp; fotovoltaika</span>
                 </h1>
 
                 <p className="text-lg md:text-xl text-neutral-500 mb-10 max-w-xl leading-relaxed opacity-0 animate-fade-in-up stagger-2">
-                  Navrhujeme a realizujeme systémy řízení, měření a zabezpečení
-                  pro průmysl i fotovoltaiku. Od prvního návrhu po dlouhodobý
+                  Navrhujeme a realizujeme systémy řízení a měření pro průmysl
+                  i fotovoltaiku. Od prvního návrhu po dlouhodobý
                   servis.
                 </p>
 
@@ -80,7 +78,7 @@ export default function Home() {
               Čím se zabýváme
             </h2>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               {/* Pillar 1 - Průmyslová automatizace */}
               <a
                 href="/mar-telemetrie"
@@ -249,79 +247,6 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-
-              {/* Pillar 3 - Zabezpečení */}
-              <a
-                href="/zabezpeceni"
-                className="pillar-card group relative bg-white border border-neutral-200 rounded-2xl p-8 hover:shadow-xl hover:shadow-neutral-500/10 overflow-hidden"
-              >
-                <div className="absolute top-0 left-0 w-1 h-full bg-neutral-700 rounded-l-2xl"></div>
-                <div className="absolute -top-6 -right-6 font-heading text-[120px] font-bold text-neutral-100 leading-none select-none">
-                  03
-                </div>
-
-                <div className="relative z-10">
-                  <div className="w-12 h-12 bg-neutral-100 border border-neutral-200 rounded-xl flex items-center justify-center mb-6">
-                    <svg
-                      className="w-6 h-6 text-neutral-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={1.5}
-                        d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
-                      />
-                    </svg>
-                  </div>
-
-                  <h3 className="font-heading text-2xl font-bold text-neutral-900 mb-3">
-                    Zabezpečení
-                  </h3>
-                  <p className="text-neutral-500 leading-relaxed mb-6">
-                    EZS Jablotron, kamerové systémy a přístupové systémy.
-                    Komplexní ochrana objektů.
-                  </p>
-
-                  <ul className="space-y-2 text-sm text-neutral-400 mb-8">
-                    <li className="flex items-center">
-                      <span className="w-1 h-1 bg-neutral-500 rounded-full mr-3 flex-shrink-0"></span>
-                      EZS Jablotron
-                    </li>
-                    <li className="flex items-center">
-                      <span className="w-1 h-1 bg-neutral-500 rounded-full mr-3 flex-shrink-0"></span>
-                      IP kamerové systémy
-                    </li>
-                    <li className="flex items-center">
-                      <span className="w-1 h-1 bg-neutral-500 rounded-full mr-3 flex-shrink-0"></span>
-                      Přístupové systémy
-                    </li>
-                    <li className="flex items-center">
-                      <span className="w-1 h-1 bg-neutral-500 rounded-full mr-3 flex-shrink-0"></span>
-                      Servis a údržba
-                    </li>
-                  </ul>
-
-                  <div className="flex items-center text-neutral-600 font-heading font-medium text-sm group-hover:gap-3 gap-2 transition-all">
-                    Více o zabezpečení
-                    <svg
-                      className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M17 8l4 4m0 0l-4 4m4-4H3"
-                      />
-                    </svg>
-                  </div>
-                </div>
-              </a>
             </div>
 
             {/* Produkt - Unigrid Telemetry */}
@@ -425,7 +350,7 @@ export default function Home() {
                 </h2>
                 <div className="space-y-4 text-neutral-600 leading-relaxed text-lg">
                   <p>
-                    Specializujeme se na automatizaci, fotovoltaiku a zabezpečení
+                    Specializujeme se na automatizaci a fotovoltaiku
                     průmyslových i komerčních objektů. Kombinujeme praktické
                     zkušenosti s moderními technologiemi.
                   </p>

@@ -17,7 +17,7 @@ export default function Footer() {
               className="brightness-0 invert opacity-90 mb-5"
             />
             <p className="text-sm text-neutral-500 leading-relaxed mb-6">
-              Automatizace, FVE a zabezpečení.
+              Automatizace a FVE.
               <br />
               Od návrhu po dlouhodobý servis.
             </p>
@@ -58,14 +58,6 @@ export default function Footer() {
                   className="text-neutral-500 hover:text-white transition-colors link-reveal"
                 >
                   Fotovoltaika
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/zabezpeceni"
-                  className="text-neutral-500 hover:text-white transition-colors link-reveal"
-                >
-                  Zabezpečení
                 </a>
               </li>
             </ul>
