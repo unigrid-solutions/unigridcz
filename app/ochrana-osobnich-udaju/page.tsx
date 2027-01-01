@@ -84,7 +84,8 @@ export default function OchranaOsobnichUdaju() {
     <>
       <Header />
       <main className="pt-20 md:pt-24 noise-bg">
-        <article className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 max-w-4xl">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 md:pt-8 md:pb-24">
+        <article className="max-w-4xl">
           <div className="flex items-center gap-3 mb-6">
             <div className="h-px w-12 bg-primary-600"></div>
             <span className="font-mono text-xs tracking-widest uppercase text-primary-600">
@@ -324,6 +325,7 @@ export default function OchranaOsobnichUdaju() {
           </p>
           <p className={p}>Tyto zásady jsou účinné od <strong>1. 1. 2027</strong>.</p>
         </article>
+        </div>
       </main>
       <Footer />
     </>
