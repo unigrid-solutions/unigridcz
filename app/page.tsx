@@ -10,7 +10,7 @@ export default function Home() {
         {/* Hero Section */}
         <section id="hero" className="pt-20 md:pt-24 noise-bg">
           <div className="dot-grid">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 lg:py-40">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 md:pt-12 md:pb-32 lg:pt-14 lg:pb-40">
               <div className="max-w-5xl">
                 <div className="flex items-center gap-3 mb-8 opacity-0 animate-fade-in">
                   <div className="h-px w-12 bg-primary-600"></div>
