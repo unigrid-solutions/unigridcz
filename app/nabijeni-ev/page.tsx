@@ -116,7 +116,7 @@ export default function NabijeniEV() {
         {/* Hero */}
         <section className="pt-20 md:pt-24 noise-bg">
           <div className="dot-grid">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 md:pt-12 md:pb-32">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6">
                 <div className="flex items-center gap-3 mb-8">

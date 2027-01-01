@@ -27,7 +27,7 @@ export default function ChytreRizeniFVE() {
         {/* Hero Section */}
         <section className="pt-20 md:pt-24 noise-bg">
           <div className="dot-grid">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 md:pt-12 md:pb-32">
               <div className="max-w-4xl">
                 <div className="flex items-center gap-3 mb-8">
                   <div className="h-px w-12 bg-energy-600"></div>
